@@ -1,0 +1,11 @@
+/.vs
+/Parser
+/x64
+/tests/Tests
+
+Parser*.*
+*.txt
+
+!*.hpp
+!*.cpp
+!CMakeLists.txt
